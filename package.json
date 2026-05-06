@@ -1,0 +1,11 @@
+{
+  "name": "byteport-transfer-assessment",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Tiny transfer workload assessment demo for large-file network bottlenecks.",
+  "type": "module",
+  "scripts": {
+    "demo": "node scripts/run-demo.mjs"
+  }
+}
+

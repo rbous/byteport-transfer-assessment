@@ -1,0 +1,43 @@
+[
+  {
+    "id": "satellite-imagery-downlink",
+    "domain": "satellite",
+    "dataGb": 850,
+    "linkMbps": 420,
+    "latencyMs": 640,
+    "packetLossPct": 2.4,
+    "deadlineHours": 1.5,
+    "accelerationFactor": 10
+  },
+  {
+    "id": "robotics-fleet-logs",
+    "domain": "robotics",
+    "dataGb": 1200,
+    "linkMbps": 260,
+    "latencyMs": 180,
+    "packetLossPct": 1.8,
+    "deadlineHours": 3,
+    "accelerationFactor": 9.5
+  },
+  {
+    "id": "ai-training-checkpoints",
+    "domain": "ai-infra",
+    "dataGb": 4600,
+    "linkMbps": 1400,
+    "latencyMs": 85,
+    "packetLossPct": 0.4,
+    "deadlineHours": 4,
+    "accelerationFactor": 6
+  },
+  {
+    "id": "vfx-dailies-upload",
+    "domain": "media",
+    "dataGb": 220,
+    "linkMbps": 310,
+    "latencyMs": 45,
+    "packetLossPct": 0.1,
+    "deadlineHours": 8,
+    "accelerationFactor": 3
+  }
+]
+
